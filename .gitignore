@@ -1,0 +1,53 @@
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Logs
+*.log
+logs/
+
+# Browser profiles and sessions
+browser-data/
+browser-profiles/
+user-data/
+profiles/
+cookies/
+sessions/
+
+# Downloads and captured website data
+downloads/
+private-data/
+artifacts/
+playwright-report/
+test-results/
+
+# Generated reports and evidence
+reports/*
+!reports/.gitkeep
+screenshots/*
+!screenshots/.gitkeep
+
+# Temporary files
+*.tmp
+*.bak
