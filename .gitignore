@@ -4,6 +4,7 @@ target/
 *.class
 *.jar
 *.war
+classpath.txt
 
 # IDE
 .idea/
